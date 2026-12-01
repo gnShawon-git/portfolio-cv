@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Golam Nobi Shawon — Product, Analysis, Coordination &amp; Applied AI</title>
+  <meta
+    name="description"
+    content="Portfolio of Golam Nobi Shawon — Engineering postgraduate (M.Sc. CSU, B.Sc. JUST) bridging business requirements, user workflows, and technical execution across Product Management, Business Analysis, Technical Project Coordination, and Applied AI."
+  />
+
+  <!-- Inline SVG Favicon to prevent 404 console errors -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter,system-ui,sans-serif' font-weight='700' font-size='26' fill='%23ffffff'%3EGS%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS v4 Play CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <style type="text/tailwindcss">
+    @theme {
+      --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+      --font-display: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --color-brand: #1d4ed8;
+      --color-brand-dark: #1e3a8a;
+    }
+
+    html {
+      scroll-padding-top: 5.5rem;
+    }
+
+    .dot-grid-bg {
+      background-image: radial-gradient(rgba(148, 163, 184, 0.35) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-blue-100 selection:text-blue-900">
+
+  <!-- Sticky Glassmorphism Top Navigation -->
+  <header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/80 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+      <a href="#top" class="group flex items-center gap-3 focus:outline-none">
+        <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-900 font-display text-sm font-bold tracking-tight text-white shadow-sm transition-colors group-hover:bg-blue-700">
+          GNS
+        </span>
+        <div class="leading-tight">
+          <span class="block font-display text-sm font-bold text-slate-900 sm:text-base">Golam Nobi Shawon</span>
+          <span class="block font-mono text-[11px] text-slate-500">Dhaka-1230, Bangladesh</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Primary" class="hidden items-center gap-7 md:flex">
+        <a href="#focus" class="text-sm font-medium text-slate-600 transition-colors hover:text-slate-900">Capabilities</a>
+        <a href="#projects" class="text-sm font-medium text-slate-600 transition-colors hover:text-slate-900">Projects</a>
+        <a href="#experience" class="text-sm font-medium text-slate-600 transition-colors hover:text-slate-900">Experience</a>
+        <a href="#education" class="text-sm font-medium text-slate-600 transition-colors hover:text-slate-900">Education</a>
+        <a href="#contact" class="text-sm font-medium text-slate-600 transition-colors hover:text-slate-900">Contact</a>
+      </nav>
+
+      <!-- Desktop CTA & Mobile Menu Toggle -->
+      <div class="flex items-center gap-2.5">
+        <a
+          href="./Generalist_CV_Golam_Nobi_Shawon.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 rounded-lg bg-slate-900 px-3.5 py-2 text-xs font-semibold text-white shadow-sm transition-all hover:bg-blue-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 sm:text-sm"
+        >
+          <i data-lucide="file-down" class="h-4 w-4"></i>
+          <span>View / Download CV</span>
+        </a>
+
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          class="inline-flex items-center justify-center rounded-lg border border-slate-200 bg-white p-2 text-slate-700 transition-colors hover:bg-slate-100 md:hidden"
+        >
+          <i data-lucide="menu" class="h-5 w-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden border-t border-slate-200/80 bg-white/95 px-4 py-3 backdrop-blur-md md:hidden">
+      <nav aria-label="Mobile" class="flex flex-col space-y-1">
+        <a href="#focus" class="mobile-nav-link rounded-md px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100">Capabilities</a>
+        <a href="#projects" class="mobile-nav-link rounded-md px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100">Projects &amp; Research</a>
+        <a href="#experience" class="mobile-nav-link rounded-md px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100">Experience &amp; Leadership</a>
+        <a href="#education" class="mobile-nav-link rounded-md px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100">Education &amp; Credentials</a>
+        <a href="#contact" class="mobile-nav-link rounded-md px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section with Architectural Dot-Grid Background -->
+    <section class="relative overflow-hidden border-b border-slate-200/80 bg-white">
+      <div class="dot-grid-bg pointer-events-none absolute inset-0 [mask-image:radial-gradient(ellipse_at_top,black_55%,transparent_90%)]"></div>
+      <div class="pointer-events-none absolute -top-24 right-0 h-80 w-80 rounded-full bg-blue-50/80 blur-3xl"></div>
+
+      <div class="relative mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
+        <div class="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
+
+          <!-- Left Column: Positioning & Actions -->
+          <div class="lg:col-span-7">
+            <div class="mb-5 inline-flex flex-wrap items-center gap-2.5">
+              <span class="inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 font-mono text-xs font-medium text-emerald-800">
+                <span class="h-2 w-2 rounded-full bg-emerald-500"></span>
+                Open to Product, BA, Coordination &amp; Applied AI Roles
+              </span>
+              <span class="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-slate-50 px-3 py-1 font-mono text-xs text-slate-600">
+                <i data-lucide="map-pin" class="h-3.5 w-3.5 text-slate-500"></i>
+                Dhaka-1230, Bangladesh
+              </span>
+            </div>
+
+            <h1 class="font-display text-3xl font-extrabold tracking-tight text-slate-900 sm:text-5xl lg:text-[3.25rem] lg:leading-[1.12]">
+              Bridging business requirements, user workflows, and technical execution.
+            </h1>
+
+            <p class="mt-5 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
+              I’m <strong class="font-semibold text-slate-900">Golam Nobi Shawon</strong>, an engineering postgraduate
+              (<span class="font-medium text-slate-800">M.Sc. in Control Science &amp; Engineering, CSU</span>;
+              <span class="font-medium text-slate-800">B.Sc. in Electrical Engineering &amp; Automation, JUST</span>)
+              focused on <span class="font-medium text-slate-900">Product Management</span>,
+              <span class="font-medium text-slate-900">Business Analysis</span>,
+              <span class="font-medium text-slate-900">Technical Project Coordination</span>, and
+              <span class="font-medium text-slate-900">Applied AI</span>.
+            </p>
+
+            <!-- Primary & Utility Actions -->
+            <div class="mt-8 flex flex-wrap items-center gap-3">
+              <a
+                href="./Generalist_CV_Golam_Nobi_Shawon.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 rounded-xl bg-blue-700 px-5 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+              >
+                <i data-lucide="file-text" class="h-4 w-4"></i>
+                <span>View / Download CV</span>
+              </a>
+
+              <button
+                type="button"
+                data-copy-email="gnshawon.me@gmail.com"
+                class="copy-email-btn inline-flex cursor-pointer items-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm font-semibold text-slate-800 shadow-xs transition-all hover:border-slate-400 hover:bg-slate-50"
+              >
+                <i data-lucide="copy" class="h-4 w-4 text-slate-500"></i>
+                <span class="copy-label">Copy Email</span>
+              </button>
+
+              <a
+                href="https://www.linkedin.com/in/golam-nobi-shawon/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn Profile"
+                class="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-medium text-slate-700 transition-colors hover:border-blue-200 hover:bg-blue-50/60 hover:text-blue-800"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                <span>LinkedIn</span>
+              </a>
+
+              <a
+                href="https://github.com/gnShawon-git"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub Profile"
+                class="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-medium text-slate-700 transition-colors hover:border-slate-300 hover:bg-slate-100 hover:text-slate-900"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+
+            <!-- Direct Contact Strip -->
+            <div class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-slate-200/80 pt-5 font-mono text-xs text-slate-600">
+              <a href="mailto:gnshawon.me@gmail.com" class="inline-flex items-center gap-1.5 transition-colors hover:text-blue-700">
+                <i data-lucide="mail" class="h-3.5 w-3.5 text-slate-400"></i>
+                <span>gnshawon.me@gmail.com</span>
+              </a>
+              <a href="tel:+8801865317869" class="inline-flex items-center gap-1.5 transition-colors hover:text-blue-700">
+                <i data-lucide="phone" class="h-3.5 w-3.5 text-slate-400"></i>
+                <span>+88-01865317869</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Executive Profile Card + Headshot -->
+          <div class="lg:col-span-5">
+            <div class="mx-auto max-w-sm rounded-2xl border border-slate-200 bg-white p-4 shadow-lg shadow-slate-200/60 lg:ml-auto">
+              <div class="overflow-hidden rounded-xl border border-slate-100 bg-slate-100">
+                <img
+                  src="./assets/headshot.jpg"
+                  alt="Golam Nobi Shawon — Professional Headshot"
+                  class="aspect-square w-full object-cover object-top"
+                />
+              </div>
+
+              <div class="mt-4 grid grid-cols-3 divide-x divide-slate-200 rounded-xl border border-slate-100 bg-slate-50/80 py-3 text-center">
+                <div class="px-2">
+                  <div class="font-display text-base font-bold text-slate-900 sm:text-lg">M.Sc.</div>
+                  <div class="font-mono text-[11px] text-slate-500">CSU 3.53/4.0</div>
+                </div>
+                <div class="px-2">
+                  <div class="font-display text-base font-bold text-slate-900 sm:text-lg">120+</div>
+                  <div class="font-mono text-[11px] text-slate-500">Daily Ops/SLA</div>
+                </div>
+                <div class="px-2">
+                  <div class="font-display text-base font-bold text-slate-900 sm:text-lg">4x</div>
+                  <div class="font-mono text-[11px] text-slate-500">Merit Awards</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Capabilities Strip -->
+    <section id="focus" class="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
+      <div class="mb-8 flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
+        <div>
+          <p class="font-mono text-xs font-semibold uppercase tracking-wider text-blue-700">Executive Profile</p>
+          <h2 class="mt-1 font-display text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+            Where Engineering Rigor Meets Product &amp; Operations
+          </h2>
+        </div>
+        <p class="max-w-md text-sm text-slate-600">
+          Combining quantitative systems engineering with client-facing discovery, CRM workflows, and cross-functional team leadership.
+        </p>
+      </div>
+
+      <div class="grid gap-5 md:grid-cols-3">
+        <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs transition-shadow hover:shadow-md">
+          <div class="mb-4 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-blue-50 text-blue-700">
+            <i data-lucide="compass" class="h-5 w-5"></i>
+          </div>
+          <h3 class="font-display text-lg font-bold text-slate-900">Product &amp; Business Analysis</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600">
+            Requirement discovery, scope alignment, user workflow evaluation, structured technical specifications, and Agile/Scrum execution fundamentals.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs transition-shadow hover:shadow-md">
+          <div class="mb-4 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-slate-100 text-slate-800">
+            <i data-lucide="git-branch" class="h-5 w-5"></i>
+          </div>
+          <h3 class="font-display text-lg font-bold text-slate-900">Technical Coordination &amp; Ops</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600">
+            Translating research and client goals into execution milestones, operating multi-platform CRM/ticketing queues under strict FCR and SLA targets.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs transition-shadow hover:shadow-md">
+          <div class="mb-4 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-50 text-indigo-700">
+            <i data-lucide="cpu" class="h-5 w-5"></i>
+          </div>
+          <h3 class="font-display text-lg font-bold text-slate-900">Applied AI &amp; Systems</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600">
+            Enterprise RBAC RAG architectures (FastAPI, Qdrant Cloud, Gemini, FastMCP), monocular depth perception, YOLO detection, and LLM workflow utilities.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects & Research -->
+    <section id="projects" class="border-t border-slate-200/80 bg-white py-16">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-10 flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
+          <div>
+            <p class="font-mono text-xs font-semibold uppercase tracking-wider text-blue-700">Selected Work</p>
+            <h2 class="mt-1 font-display text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+              Featured Projects &amp; Research
+            </h2>
+          </div>
+          <a
+            href="https://github.com/gnShawon-git"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-700 transition-colors hover:text-blue-900"
+          >
+            <span>Explore GitHub Repositories</span>
+            <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
+          </a>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-2">
+          <!-- Project 1: AetherCore RBAC -->
+          <article class="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-slate-50/50 p-6 transition-all hover:border-blue-300 hover:bg-white hover:shadow-md">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-0.5 font-mono text-[11px] font-medium text-emerald-800">
+                  <span class="h-1.5 w-1.5 rounded-full bg-emerald-500"></span>
+                  Live Prototype
+                </span>
+                <span class="font-mono text-xs text-slate-500">Applied AI / Security</span>
+              </div>
+
+              <h3 class="mt-4 font-display text-xl font-bold text-slate-900">
+                AetherCore RBAC — Enterprise Pre-Retrieval RAG Assistant
+              </h3>
+
+              <p class="mt-3 text-sm leading-relaxed text-slate-600">
+                Role-based enterprise knowledge assistant built with FastAPI, Qdrant Cloud, Gemini, and FastMCP enforcing database-level metadata filtering (<code class="rounded bg-slate-200/70 px-1.5 py-0.5 font-mono text-xs text-slate-800">public</code> vs. <code class="rounded bg-slate-200/70 px-1.5 py-0.5 font-mono text-xs text-slate-800">restricted</code> scopes) with live category audit trails.
+              </p>
+
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="rounded-md border border-slate-200 bg-white px-2.5 py-1 font-mono text-[11px] text-slate-700">FastAPI</span>
+                <span class="rounded-md border border-slate-200 bg-white px-2.5 py-1 font-mono text-[11px] text-slate-700">Qdrant Cloud</span>
+                <span class="rounded-md border border-slate-200 bg-white px-2.5 py-1 font-mono text-[11px] text-slate-700">Gemini</span>
+                <span class="rounded-md border border-slate-200 bg-white px-2.5 py-1 font-mono text-[11px] text-slate-700">FastMCP</span>
+                <span class="rounded-md border border-slate-200 bg-white px-2.5 py-1 font-mono text-[11px] text-slate-700">RBAC Filtering</span>
+              </div>
+            </div>
+
+            <div class="mt-6 flex flex-wrap items-center gap-3 border-t border-slate-200/80 pt-4">
+              <a
+                href="https://shawon-prototype.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 rounded-lg bg-slate-900 px-3.5 py-2 text-xs font-semibold text-white transition-colors hover:bg-blue-700"
+              >
+                <i data-lucide="external-link" class="h-3.5 w-3.5"></i>
+                <span>Live Demo</span>
+              </a>
+              <a
+                href="https://github.com/gnShawon-git/aethercore-rbac"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-100 hover:text-slate-900"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-3.5 w-3.5"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                <span>GitHub Repo</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: Highway Perception System Project -->
+          <article class="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-slate-50/50 p-6 transition-all hover:border-blue-300 hover:bg-white hover:shadow-md">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1.5 rounded-full border border-blue-200 bg-blue-50 px-2.5 py-0.5 font-mono text-[11px] font-medium text-blue-800">
+                  Dec 2023 – Present
+                </span>
+                <span class="font-mono text-xs text-slate-500">AIRL, CSU</span>
+              </div>
+
+              <h3 class="mt-4 font-display text-xl font-bold text-slate-900">
+                Highway Perception System Project
+              </h3>
+
+              <p class="mt-3 text-sm leading-relaxed text-slate-600">
+                Coordinated technical deliverables for an automated environmental perception system at Central South University’s AIRL lab, translating research goals into execution milestones.
+              </p>
+
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="rounded-md border border-slate-200 bg-white px-2.5 py-1 font-mono text-[11px] text-slate-700">Technical Coordination</span>
+                <span class="rounded-md border border-slate-200 bg-white px-2.5 py-1 font-mono text-[11px] text-slate-700">Environmental Perception</span>
+                <span class="rounded-md border border-slate-200 bg-white px-2.5 py-1 font-mono text-[11px] text-slate-700">Milestone Delivery</span>
+              </div>
+            </div>
+
+            <div class="mt-6 flex flex-wrap items-center gap-3 border-t border-slate-200/80 pt-4">
+              <a
+                href="https://airl.csu.edu.cn/projects/gonglu.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 rounded-lg bg-slate-900 px-3.5 py-2 text-xs font-semibold text-white transition-colors hover:bg-blue-700"
+              >
+                <i data-lucide="external-link" class="h-3.5 w-3.5"></i>
+                <span>Project Page</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3: Monocular Object-Level Depth Estimation Research -->
+          <article class="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-slate-50/50 p-6 transition-all hover:border-blue-300 hover:bg-white hover:shadow-md">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1.5 rounded-full border border-amber-200 bg-amber-50 px-2.5 py-0.5 font-mono text-[11px] font-medium text-amber-800">
+                  Under Review
+                </span>
+                <span class="font-mono text-xs text-slate-500">Lead Author</span>
+              </div>
+
+              <h3 class="mt-4 font-display text-xl font-bold text-slate-900">
+                Monocular Object-Level Depth Estimation Research
+              </h3>
+
+              <p class="mt-3 text-sm leading-relaxed text-slate-600">
+                Lead author on applied AI depth estimation research, managing experimental benchmarking, cross-author collaboration, and technical documentation.
+              </p>
+
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="rounded-md border border-slate-200 bg-white px-2.5 py-1 font-mono text-[11px] text-slate-700">Computer Vision</span>
+                <span class="rounded-md border border-slate-200 bg-white px-2.5 py-1 font-mono text-[11px] text-slate-700">Benchmarking</span>
+                <span class="rounded-md border border-slate-200 bg-white px-2.5 py-1 font-mono text-[11px] text-slate-700">Technical Authoring</span>
+              </div>
+            </div>
+
+            <div class="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-slate-200/80 pt-4">
+              <span class="inline-flex items-center gap-1.5 font-mono text-xs text-slate-500">
+                <i data-lucide="book-open" class="h-3.5 w-3.5"></i>
+                <span>Manuscript under peer review</span>
+              </span>
+              <a
+                href="./Generalist_CV_Golam_Nobi_Shawon.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-700 transition-colors hover:text-blue-900"
+              >
+                <span>See Research Summary in CV</span>
+                <i data-lucide="arrow-up-right" class="h-3.5 w-3.5"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 4: Target Detection & AI Workflow Prototyping -->
+          <article class="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-slate-50/50 p-6 transition-all hover:border-blue-300 hover:bg-white hover:shadow-md">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-2.5 py-0.5 font-mono text-[11px] font-medium text-slate-700">
+                  Thesis &amp; Tooling
+                </span>
+                <span class="font-mono text-xs text-slate-500">CV &amp; LLM Utilities</span>
+              </div>
+
+              <h3 class="mt-4 font-display text-xl font-bold text-slate-900">
+                Target Detection &amp; AI Workflow Prototyping
+              </h3>
+
+              <p class="mt-3 text-sm leading-relaxed text-slate-600">
+                YOLO traffic object detection thesis pipeline paired with custom LLM API utilities for automated document extraction and research summarization.
+              </p>
+
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="rounded-md border border-slate-200 bg-white px-2.5 py-1 font-mono text-[11px] text-slate-700">YOLO</span>
+                <span class="rounded-md border border-slate-200 bg-white px-2.5 py-1 font-mono text-[11px] text-slate-700">Python</span>
+                <span class="rounded-md border border-slate-200 bg-white px-2.5 py-1 font-mono text-[11px] text-slate-700">LLM APIs</span>
+                <span class="rounded-md border border-slate-200 bg-white px-2.5 py-1 font-mono text-[11px] text-slate-700">Document Extraction</span>
+              </div>
+            </div>
+
+            <div class="mt-6 flex flex-wrap items-center gap-3 border-t border-slate-200/80 pt-4">
+              <a
+                href="https://github.com/gnShawon-git"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-100 hover:text-slate-900"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-3.5 w-3.5"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                <span>View GitHub Profile</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Leadership Timeline -->
+    <section id="experience" class="border-t border-slate-200/80 bg-slate-50 py-16">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-10">
+          <p class="font-mono text-xs font-semibold uppercase tracking-wider text-blue-700">Track Record</p>
+          <h2 class="mt-1 font-display text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+            Experience &amp; Leadership Timeline
+          </h2>
+        </div>
+
+        <div class="grid gap-10 lg:grid-cols-12">
+          <!-- Professional Experience Timeline -->
+          <div class="lg:col-span-7">
+            <h3 class="mb-6 flex items-center gap-2 font-display text-lg font-bold text-slate-900">
+              <i data-lucide="briefcase" class="h-5 w-5 text-blue-700"></i>
+              <span>Professional Experience</span>
+            </h3>
+
+            <ol class="relative space-y-8 border-l border-slate-300 pl-6">
+              <li class="relative">
+                <span class="absolute -left-[31px] top-1.5 flex h-3.5 w-3.5 items-center justify-center rounded-full border-2 border-blue-700 bg-white"></span>
+                <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+                  <div class="flex flex-wrap items-baseline justify-between gap-2">
+                    <h4 class="font-display text-base font-bold text-slate-900 sm:text-lg">
+                      Freelance Web Design &amp; WordPress Consultant
+                    </h4>
+                    <span class="rounded-md bg-slate-100 px-2.5 py-0.5 font-mono text-xs font-medium text-slate-700">2018 – 2019</span>
+                  </div>
+                  <p class="mt-1 text-sm font-medium text-blue-700">Fiverr · Global Clients</p>
+                  <p class="mt-3 text-sm leading-relaxed text-slate-600">
+                    Client discovery, branding advisory, PSD-to-front-end web design, end-to-end WordPress setups, speed optimization, and live client walkthroughs.
+                  </p>
+                </div>
+              </li>
+
+              <li class="relative">
+                <span class="absolute -left-[31px] top-1.5 flex h-3.5 w-3.5 items-center justify-center rounded-full border-2 border-slate-500 bg-white"></span>
+                <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+                  <div class="flex flex-wrap items-baseline justify-between gap-2">
+                    <h4 class="font-display text-base font-bold text-slate-900 sm:text-lg">
+                      Customer Service Associate (CSA)
+                    </h4>
+                    <span class="rounded-md bg-slate-100 px-2.5 py-0.5 font-mono text-xs font-medium text-slate-700">2017 – 2018</span>
+                  </div>
+                  <p class="mt-1 text-sm font-medium text-blue-700">Genex Infosys Limited / Robi Axiata Ltd</p>
+                  <p class="mt-3 text-sm leading-relaxed text-slate-600">
+                    Managed 120+ daily customer interactions across 6–7 internal CRM/ticketing platforms, structured issue logging, escalations, and strict FCR/SLA adherence.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <!-- Leadership & Governance -->
+          <div class="lg:col-span-5">
+            <h3 class="mb-6 flex items-center gap-2 font-display text-lg font-bold text-slate-900">
+              <i data-lucide="award" class="h-5 w-5 text-blue-700"></i>
+              <span>Leadership &amp; Governance</span>
+            </h3>
+
+            <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+              <ul class="divide-y divide-slate-100">
+                <li class="pb-4 first:pt-0">
+                  <div class="flex items-start justify-between gap-3">
+                    <div>
+                      <p class="text-sm font-semibold text-slate-900">Vice Secretary, Academic Peer Support Team</p>
+                      <p class="text-xs text-slate-500">Central South University (CSU)</p>
+                    </div>
+                    <span class="shrink-0 font-mono text-xs text-slate-600">2024–2025</span>
+                  </div>
+                </li>
+
+                <li class="py-4">
+                  <div class="flex items-start justify-between gap-3">
+                    <div>
+                      <p class="text-sm font-semibold text-slate-900">Volunteer Team Lead, Student Onboarding &amp; Operations</p>
+                      <p class="text-xs text-slate-500">Central South University (CSU)</p>
+                    </div>
+                    <span class="shrink-0 font-mono text-xs text-slate-600">2024–2026</span>
+                  </div>
+                </li>
+
+                <li class="py-4">
+                  <div class="flex items-start justify-between gap-3">
+                    <div>
+                      <p class="text-sm font-semibold text-slate-900">Elected Class Representative</p>
+                      <p class="text-xs text-slate-500">Jiangsu University of Science and Technology (JUST)</p>
+                    </div>
+                    <span class="shrink-0 font-mono text-xs text-slate-600">2019–2023</span>
+                  </div>
+                </li>
+
+                <li class="py-4">
+                  <div class="flex items-start justify-between gap-3">
+                    <div>
+                      <p class="text-sm font-semibold text-slate-900">Volunteer Lead</p>
+                      <p class="text-xs text-slate-500">Bangladesh Red Crescent Society</p>
+                    </div>
+                    <span class="shrink-0 font-mono text-xs text-slate-600">2015–2019</span>
+                  </div>
+                </li>
+
+                <li class="pt-4 last:pb-0">
+                  <div class="flex items-start justify-between gap-3">
+                    <div>
+                      <p class="text-sm font-semibold text-slate-900">BNCC Cadet</p>
+                      <p class="text-xs text-slate-500">Adamjee Cantonment College</p>
+                    </div>
+                    <span class="shrink-0 font-mono text-xs text-slate-600">2012–2014</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education, Awards & Certifications -->
+    <section id="education" class="border-t border-slate-200/80 bg-white py-16">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-10">
+          <p class="font-mono text-xs font-semibold uppercase tracking-wider text-blue-700">Academic &amp; Credentials</p>
+          <h2 class="mt-1 font-display text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+            Education, Awards &amp; Certifications
+          </h2>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-2">
+          <!-- M.Sc. Card -->
+          <div class="rounded-2xl border border-slate-200 bg-slate-50/60 p-6">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 rounded-md bg-blue-50 px-2.5 py-1 font-mono text-xs font-semibold text-blue-800">
+                <i data-lucide="graduation-cap" class="h-3.5 w-3.5"></i>
+                Master of Science
+              </span>
+              <span class="font-mono text-xs text-slate-600">2023 – Expected Dec 2026</span>
+            </div>
+            <h3 class="mt-4 font-display text-lg font-bold text-slate-900">
+              M.Sc. in Control Science and Engineering
+            </h3>
+            <p class="mt-1 text-sm font-medium text-slate-700">Central South University (CSU), China</p>
+            <div class="mt-4 inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-3 py-1.5 font-mono text-xs font-semibold text-slate-800">
+              <span>CGPA: 3.53 / 4.00</span>
+            </div>
+          </div>
+
+          <!-- B.Sc. Card -->
+          <div class="rounded-2xl border border-slate-200 bg-slate-50/60 p-6">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 rounded-md bg-slate-200/80 px-2.5 py-1 font-mono text-xs font-semibold text-slate-800">
+                <i data-lucide="graduation-cap" class="h-3.5 w-3.5"></i>
+                Bachelor of Science
+              </span>
+              <span class="font-mono text-xs text-slate-600">2019 – 2023</span>
+            </div>
+            <h3 class="mt-4 font-display text-lg font-bold text-slate-900">
+              B.Sc. in Electrical Engineering &amp; Automation
+            </h3>
+            <p class="mt-1 text-sm font-medium text-slate-700">Jiangsu University of Science and Technology (JUST), China</p>
+            <div class="mt-4 inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-3 py-1.5 font-mono text-xs font-semibold text-slate-800">
+              <span>CGPA: 3.70 / 5.00 (87%)</span>
+            </div>
+          </div>
+
+          <!-- Scholarships & Conferences -->
+          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+            <div class="mb-4 flex items-center gap-2">
+              <i data-lucide="trophy" class="h-5 w-5 text-blue-700"></i>
+              <h3 class="font-display text-lg font-bold text-slate-900">Scholarships &amp; Conferences</h3>
+            </div>
+            <ul class="space-y-3 text-sm text-slate-600">
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-emerald-600"></i>
+                <span><strong class="font-semibold text-slate-900">CSU Full Graduate Scholarship</strong> (2023–2026)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-emerald-600"></i>
+                <span><strong class="font-semibold text-slate-900">3x Jiangsu Provincial Government Academic Excellence Scholarships</strong> (2020–2022)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-blue-600"></i>
+                <span><strong class="font-semibold text-slate-900">IEEE/RSJ IROS 2022</strong> conference attendee</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Training & Languages -->
+          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+            <div class="mb-4 flex items-center gap-2">
+              <i data-lucide="languages" class="h-5 w-5 text-blue-700"></i>
+              <h3 class="font-display text-lg font-bold text-slate-900">Training &amp; Languages</h3>
+            </div>
+
+            <div class="space-y-4">
+              <div>
+                <p class="font-mono text-[11px] font-semibold uppercase tracking-wider text-slate-500">Technical Training</p>
+                <div class="mt-2 flex flex-wrap gap-2">
+                  <span class="rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-800">
+                    Front-End Web Development (Creative IT)
+                  </span>
+                  <span class="rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-800">
+                    Practical SEO (BITM)
+                  </span>
+                  <span class="rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-800">
+                    WordPress Web Development (CodemanBD)
+                  </span>
+                </div>
+              </div>
+
+              <div>
+                <p class="font-mono text-[11px] font-semibold uppercase tracking-wider text-slate-500">Languages</p>
+                <div class="mt-2 grid grid-cols-2 gap-2 text-xs">
+                  <div class="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2">
+                    <span class="font-semibold text-slate-900">English</span>
+                    <span class="block text-slate-500">Full Professional</span>
+                  </div>
+                  <div class="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2">
+                    <span class="font-semibold text-slate-900">Bengali</span>
+                    <span class="block text-slate-500">Native</span>
+                  </div>
+                  <div class="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2">
+                    <span class="font-semibold text-slate-900">Chinese</span>
+                    <span class="block text-slate-500">Basic</span>
+                  </div>
+                  <div class="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2">
+                    <span class="font-semibold text-slate-900">Hindi</span>
+                    <span class="block text-slate-500">Conversational</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Executive Contact Section -->
+    <section id="contact" class="border-t border-slate-200/80 bg-slate-900 py-16 text-white">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col justify-between gap-8 lg:flex-row lg:items-center">
+          <div class="max-w-xl">
+            <p class="font-mono text-xs font-semibold uppercase tracking-wider text-blue-400">Get in Touch</p>
+            <h2 class="mt-2 font-display text-2xl font-bold tracking-tight text-white sm:text-3xl">
+              Let’s connect on product, analysis, coordination, or applied AI initiatives.
+            </h2>
+            <p class="mt-3 text-sm leading-relaxed text-slate-300">
+              Based in Dhaka-1230, Bangladesh. Available for full-time, hybrid, or remote collaborations.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-3 sm:flex-row sm:flex-wrap lg:justify-end">
+            <button
+              type="button"
+              data-copy-email="gnshawon.me@gmail.com"
+              class="copy-email-btn inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl bg-blue-600 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-blue-500"
+            >
+              <i data-lucide="copy" class="h-4 w-4"></i>
+              <span class="copy-label">Copy gnshawon.me@gmail.com</span>
+            </button>
+
+            <a
+              href="mailto:gnshawon.me@gmail.com"
+              class="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-700 bg-slate-800 px-4 py-3 text-sm font-medium text-slate-100 transition-colors hover:border-slate-500 hover:bg-slate-700"
+            >
+              <i data-lucide="mail" class="h-4 w-4 text-slate-300"></i>
+              <span>Email Directly</span>
+            </a>
+
+            <a
+              href="tel:+8801865317869"
+              class="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-700 bg-slate-800 px-4 py-3 text-sm font-medium text-slate-100 transition-colors hover:border-slate-500 hover:bg-slate-700"
+            >
+              <i data-lucide="phone" class="h-4 w-4 text-slate-300"></i>
+              <span>+88-01865317869</span>
+            </a>
+
+            <a
+              href="./Generalist_CV_Golam_Nobi_Shawon.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-700 bg-slate-800 px-4 py-3 text-sm font-medium text-slate-100 transition-colors hover:border-slate-500 hover:bg-slate-700"
+            >
+              <i data-lucide="file-down" class="h-4 w-4 text-slate-300"></i>
+              <span>View / Download CV</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="mt-10 flex flex-col items-start justify-between gap-4 border-t border-slate-800 pt-6 text-xs text-slate-400 sm:flex-row sm:items-center">
+          <p>&copy; <span id="current-year">2026</span> Golam Nobi Shawon · Dhaka-1230, Bangladesh</p>
+          <div class="flex items-center gap-5">
+            <a
+              href="https://www.linkedin.com/in/golam-nobi-shawon/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 transition-colors hover:text-white"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-3.5 w-3.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a
+              href="https://github.com/gnShawon-git"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 transition-colors hover:text-white"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-3.5 w-3.5"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Subtle Copy Confirmation Toast -->
+  <div
+    id="copy-toast"
+    role="status"
+    aria-live="polite"
+    class="pointer-events-none fixed bottom-5 right-5 z-50 translate-y-3 rounded-xl border border-slate-700 bg-slate-900 px-4 py-2.5 text-xs font-medium text-white opacity-0 shadow-lg transition-all duration-200"
+  >
+    Email copied: gnshawon.me@gmail.com
+  </div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      // Render Lucide Icons
+      if (window.lucide && typeof window.lucide.createIcons === "function") {
+        window.lucide.createIcons();
+      }
+
+      // Dynamic copyright year
+      const yearEl = document.getElementById("current-year");
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+
+      // Mobile navigation toggle
+      const menuBtn = document.getElementById("mobile-menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+      const mobileLinks = document.querySelectorAll(".mobile-nav-link");
+
+      if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener("click", () => {
+          const isHidden = mobileMenu.classList.toggle("hidden");
+          menuBtn.setAttribute("aria-expanded", String(!isHidden));
+        });
+
+        mobileLinks.forEach((link) => {
+          link.addEventListener("click", () => {
+            mobileMenu.classList.add("hidden");
+            menuBtn.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+
+      // One-click Copy Email buttons with clipboard fallback
+      const copyButtons = document.querySelectorAll(".copy-email-btn");
+      const toast = document.getElementById("copy-toast");
+      let toastTimer = null;
+
+      async function copyText(text) {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(text);
+          return;
+        }
+        const tempInput = document.createElement("textarea");
+        tempInput.value = text;
+        tempInput.setAttribute("readonly", "");
+        tempInput.style.position = "fixed";
+        tempInput.style.left = "-9999px";
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand("copy");
+        document.body.removeChild(tempInput);
+      }
+
+      copyButtons.forEach((btn) => {
+        const label = btn.querySelector(".copy-label");
+        const originalText = label ? label.textContent : "";
+
+        btn.addEventListener("click", async () => {
+          const email = btn.getAttribute("data-copy-email") || "gnshawon.me@gmail.com";
+          try {
+            await copyText(email);
+            if (label) {
+              label.textContent = "Email Copied!";
+              setTimeout(() => {
+                label.textContent = originalText;
+              }, 2000);
+            }
+            if (toast) {
+              toast.classList.remove("opacity-0", "translate-y-3");
+              toast.classList.add("opacity-100", "translate-y-0");
+              clearTimeout(toastTimer);
+              toastTimer = setTimeout(() => {
+                toast.classList.remove("opacity-100", "translate-y-0");
+                toast.classList.add("opacity-0", "translate-y-3");
+              }, 2200);
+            }
+          } catch (err) {
+            console.error("Failed to copy email:", err);
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
