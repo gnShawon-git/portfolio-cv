@@ -53,14 +53,14 @@
 
   <!-- Sticky Glassmorphism Top Navigation -->
   <header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/80 backdrop-blur-md">
-    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
-      <a href="#top" class="group flex items-center gap-3 focus:outline-none">
-        <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-900 font-display text-sm font-bold tracking-tight text-white shadow-sm transition-colors group-hover:bg-blue-700">
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3 sm:px-6 sm:py-3.5 lg:px-8">
+      <a href="#top" class="group flex min-w-0 items-center gap-2.5 focus:outline-none sm:gap-3">
+        <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-slate-900 font-display text-sm font-bold tracking-tight text-white shadow-sm transition-colors group-hover:bg-blue-700">
           GNS
         </span>
-        <div class="leading-tight">
-          <span class="block font-display text-sm font-bold text-slate-900 sm:text-base">Golam Nobi Shawon</span>
-          <span class="block font-mono text-[11px] text-slate-500">Product • Technical BA • Applied AI</span>
+        <div class="min-w-0 leading-tight">
+          <span class="block truncate font-display text-sm font-bold text-slate-900 sm:text-base">Golam Nobi Shawon</span>
+          <span class="hidden font-mono text-[11px] text-slate-500 sm:block">Product • Technical BA • Applied AI</span>
         </div>
       </a>
 
@@ -74,15 +74,16 @@
       </nav>
 
       <!-- Desktop CTA & Mobile Menu Toggle -->
-      <div class="flex items-center gap-2.5">
+      <div class="flex shrink-0 items-center gap-2 sm:gap-2.5">
         <a
           href="./Generalist_CV_Golam_Nobi_Shawon.pdf"
           target="_blank"
           rel="noopener noreferrer"
-          class="inline-flex items-center gap-2 rounded-lg bg-slate-900 px-3.5 py-2 text-xs font-semibold text-white shadow-sm transition-all hover:bg-blue-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 sm:text-sm"
+          class="inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg bg-slate-900 px-3 py-2 text-xs font-semibold text-white shadow-sm transition-all hover:bg-blue-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 sm:gap-2 sm:px-3.5 sm:text-sm"
         >
-          <i data-lucide="file-down" class="h-4 w-4"></i>
-          <span>View / Download CV</span>
+          <i data-lucide="file-down" class="h-4 w-4 shrink-0"></i>
+          <span class="sm:hidden">CV</span>
+          <span class="hidden sm:inline">View / Download CV</span>
         </a>
 
         <button
@@ -116,23 +117,23 @@
       <div class="dot-grid-bg pointer-events-none absolute inset-0 [mask-image:radial-gradient(ellipse_at_top,black_55%,transparent_90%)]"></div>
       <div class="pointer-events-none absolute -top-24 right-0 h-80 w-80 rounded-full bg-blue-50/80 blur-3xl"></div>
 
-      <div class="relative mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
-        <div class="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
+      <div class="relative mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
+        <div class="grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_21.5rem] lg:gap-10">
 
           <!-- Left Column: Positioning & Actions -->
-          <div class="lg:col-span-7">
-            <div class="mb-5 inline-flex flex-wrap items-center gap-2.5">
-              <span class="inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 font-mono text-xs font-medium text-emerald-800">
-                <span class="h-2 w-2 rounded-full bg-emerald-500"></span>
+          <div>
+            <div class="mb-5 flex flex-wrap items-center gap-2">
+              <span class="inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 font-mono text-[11px] font-medium text-emerald-800 sm:text-xs">
+                <span class="h-2 w-2 shrink-0 rounded-full bg-emerald-500"></span>
                 Open to Product, BA, Coordination &amp; Applied AI Roles
               </span>
-              <span class="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-slate-50 px-3 py-1 font-mono text-xs text-slate-600">
-                <i data-lucide="map-pin" class="h-3.5 w-3.5 text-slate-500"></i>
+              <span class="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-slate-50 px-3 py-1 font-mono text-[11px] text-slate-600 sm:text-xs">
+                <i data-lucide="map-pin" class="h-3.5 w-3.5 shrink-0 text-slate-500"></i>
                 Dhaka-1230, Bangladesh
               </span>
             </div>
 
-            <h1 class="font-display text-3xl font-extrabold tracking-tight text-slate-900 sm:text-5xl lg:text-[3.25rem] lg:leading-[1.12]">
+            <h1 class="text-balance font-display text-3xl font-extrabold tracking-tight text-slate-900 sm:text-5xl lg:text-[3.25rem] lg:leading-[1.12]">
               Bridging business requirements, user workflows, and technical execution.
             </h1>
 
@@ -147,34 +148,47 @@
             </p>
 
             <!-- Primary & Utility Actions -->
-            <div class="mt-8 flex flex-wrap items-center gap-3">
+            <div class="mt-7 grid grid-cols-2 gap-2.5 sm:mt-8 sm:flex sm:flex-wrap sm:items-center sm:gap-2">
               <a
                 href="./Generalist_CV_Golam_Nobi_Shawon.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 rounded-xl bg-blue-700 px-5 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                class="col-span-2 inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-blue-700 px-4 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 sm:col-span-1 sm:px-4"
               >
-                <i data-lucide="file-text" class="h-4 w-4"></i>
+                <i data-lucide="file-text" class="h-4 w-4 shrink-0"></i>
                 <span>View / Download CV</span>
               </a>
 
               <button
                 type="button"
                 data-copy-email="gnshawon.me@gmail.com"
-                class="copy-email-btn inline-flex cursor-pointer items-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm font-semibold text-slate-800 shadow-xs transition-all hover:border-slate-400 hover:bg-slate-50"
+                class="copy-email-btn inline-flex cursor-pointer items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border border-slate-300 bg-white px-3 py-3 text-sm font-semibold text-slate-800 shadow-xs transition-all hover:border-slate-400 hover:bg-slate-50 sm:px-3.5"
               >
-                <i data-lucide="copy" class="h-4 w-4 text-slate-500"></i>
+                <i data-lucide="copy" class="h-4 w-4 shrink-0 text-slate-500"></i>
                 <span class="copy-label">Copy Email</span>
               </button>
+
+              <a
+                href="https://wa.me/8801865317869?text=Hi%20Shawon%2C%20I%20came%20across%20your%20portfolio%20and%20would%20like%20to%20connect."
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Chat on WhatsApp"
+                class="inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border border-emerald-200 bg-emerald-50/80 px-3 py-3 text-sm font-semibold text-emerald-800 transition-colors hover:border-emerald-300 hover:bg-emerald-100 hover:text-emerald-900 sm:px-3.5"
+              >
+                <svg class="h-4 w-4 shrink-0 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.473 1.331 4.985L2 22l5.188-1.361a9.927 9.927 0 0 0 4.843 1.258h.004c5.515 0 9.968-4.453 9.968-9.969A9.922 9.922 0 0 0 19.08 4.92 9.922 9.922 0 0 0 12.031 2zm5.814 14.273c-.244.688-1.418 1.316-1.976 1.399-.507.075-1.148.107-1.853-.117-.428-.136-.977-.318-1.681-.622-2.956-1.276-4.887-4.253-5.035-4.45-.147-.197-1.202-1.599-1.202-3.05 0-1.451.76-2.164 1.03-2.459.27-.295.589-.369.786-.369.196 0 .393.002.565.01.181.009.424-.069.663.506.245.59.834 2.034.907 2.182.074.147.123.319.025.516-.098.196-.147.319-.295.491-.147.172-.31.384-.442.516-.147.147-.301.307-.129.602.172.295.764 1.261 1.641 2.043 1.127 1.005 2.077 1.316 2.372 1.464.295.147.467.123.639-.074.172-.196.737-.86.933-1.155.197-.295.393-.246.663-.147.27.098 1.719.811 2.014.958.295.148.491.221.565.344.073.123.073.713-.171 1.401z"/>
+                </svg>
+                <span>WhatsApp</span>
+              </a>
 
               <a
                 href="https://www.linkedin.com/in/golam-nobi-shawon/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LinkedIn Profile"
-                class="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-medium text-slate-700 transition-colors hover:border-blue-200 hover:bg-blue-50/60 hover:text-blue-800"
+                class="inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border border-slate-200 bg-white px-3 py-3 text-sm font-medium text-slate-700 transition-colors hover:border-blue-200 hover:bg-blue-50/60 hover:text-blue-800 sm:px-3.5"
               >
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 shrink-0"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
                 <span>LinkedIn</span>
               </a>
 
@@ -183,28 +197,15 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="GitHub Profile"
-                class="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-medium text-slate-700 transition-colors hover:border-slate-300 hover:bg-slate-100 hover:text-slate-900"
+                class="inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border border-slate-200 bg-white px-3 py-3 text-sm font-medium text-slate-700 transition-colors hover:border-slate-300 hover:bg-slate-100 hover:text-slate-900 sm:px-3.5"
               >
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 shrink-0"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
                 <span>GitHub</span>
-              </a>
-
-              <a
-                href="https://wa.me/8801865317869?text=Hi%20Shawon%2C%20I%20came%20across%20your%20portfolio%20and%20would%20like%20to%20connect."
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Chat on WhatsApp"
-                class="inline-flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50/80 px-4 py-3 text-sm font-semibold text-emerald-800 transition-colors hover:border-emerald-300 hover:bg-emerald-100 hover:text-emerald-900"
-              >
-                <svg class="h-4 w-4 shrink-0 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.473 1.331 4.985L2 22l5.188-1.361a9.927 9.927 0 0 0 4.843 1.258h.004c5.515 0 9.968-4.453 9.968-9.969A9.922 9.922 0 0 0 19.08 4.92 9.922 9.922 0 0 0 12.031 2zm5.814 14.273c-.244.688-1.418 1.316-1.976 1.399-.507.075-1.148.107-1.853-.117-.428-.136-.977-.318-1.681-.622-2.956-1.276-4.887-4.253-5.035-4.45-.147-.197-1.202-1.599-1.202-3.05 0-1.451.76-2.164 1.03-2.459.27-.295.589-.369.786-.369.196 0 .393.002.565.01.181.009.424-.069.663.506.245.59.834 2.034.907 2.182.074.147.123.319.025.516-.098.196-.147.319-.295.491-.147.172-.31.384-.442.516-.147.147-.301.307-.129.602.172.295.764 1.261 1.641 2.043 1.127 1.005 2.077 1.316 2.372 1.464.295.147.467.123.639-.074.172-.196.737-.86.933-1.155.197-.295.393-.246.663-.147.27.098 1.719.811 2.014.958.295.148.491.221.565.344.073.123.073.713-.171 1.401z"/>
-                </svg>
-                <span>WhatsApp</span>
               </a>
             </div>
 
             <!-- Direct Contact Strip -->
-            <div class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-slate-200/80 pt-5 font-mono text-xs text-slate-600">
+            <div class="mt-6 flex flex-col items-start gap-2 border-t border-slate-200/80 pt-5 font-mono text-xs text-slate-600 sm:mt-7 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-6">
               <a href="mailto:gnshawon.me@gmail.com" class="inline-flex items-center gap-1.5 transition-colors hover:text-blue-700">
                 <i data-lucide="mail" class="h-3.5 w-3.5 text-slate-400"></i>
                 <span>gnshawon.me@gmail.com</span>
@@ -217,8 +218,8 @@
           </div>
 
           <!-- Right Column: Executive Profile Card + Headshot -->
-          <div class="lg:col-span-5">
-            <div class="mx-auto max-w-sm rounded-2xl border border-slate-200 bg-white p-4 shadow-lg shadow-slate-200/60 lg:ml-auto">
+          <div>
+            <div class="mx-auto w-full max-w-sm rounded-2xl border border-slate-200 bg-white p-4 shadow-lg shadow-slate-200/60">
               <div class="overflow-hidden rounded-xl border border-slate-100 bg-slate-100">
                 <img
                   src="./assets/headshot.jpg"
@@ -253,7 +254,7 @@
       <div class="mb-8 flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
         <div>
           <p class="font-mono text-xs font-semibold uppercase tracking-wider text-blue-700">Executive Profile</p>
-          <h2 class="mt-1 font-display text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+          <h2 class="mt-1 text-balance font-display text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
             Where Engineering Rigor Meets Product &amp; Operations
           </h2>
         </div>
@@ -439,9 +440,9 @@
                 href="./Generalist_CV_Golam_Nobi_Shawon.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-700 transition-colors hover:text-blue-900"
+                class="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-100 hover:text-slate-900"
               >
-                <span>See Research Summary in CV</span>
+                <span>Research Summary in CV</span>
                 <i data-lucide="arrow-up-right" class="h-3.5 w-3.5"></i>
               </a>
             </div>
@@ -727,12 +728,12 @@
     </section>
 
     <!-- Executive Contact Section -->
-    <section id="contact" class="border-t border-slate-200/80 bg-slate-900 py-16 text-white">
+    <section id="contact" class="border-t border-slate-200/80 bg-slate-900 pt-16 pb-24 text-white sm:pb-20">
       <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div class="flex flex-col justify-between gap-8 lg:flex-row lg:items-center">
-          <div class="max-w-xl">
+          <div class="max-w-lg">
             <p class="font-mono text-xs font-semibold uppercase tracking-wider text-blue-400">Get in Touch</p>
-            <h2 class="mt-2 font-display text-2xl font-bold tracking-tight text-white sm:text-3xl">
+            <h2 class="mt-2 text-balance font-display text-2xl font-bold tracking-tight text-white sm:text-3xl">
               Let’s connect on product, analysis, coordination, or applied AI initiatives.
             </h2>
             <p class="mt-3 text-sm leading-relaxed text-slate-300">
@@ -740,29 +741,29 @@
             </p>
           </div>
 
-          <div class="flex flex-col gap-3 sm:flex-row sm:flex-wrap lg:justify-end">
+          <div class="flex flex-col gap-3 sm:flex-row sm:flex-wrap lg:max-w-xl lg:justify-end">
             <button
               type="button"
               data-copy-email="gnshawon.me@gmail.com"
-              class="copy-email-btn inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl bg-blue-600 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-blue-500"
+              class="copy-email-btn inline-flex cursor-pointer items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-blue-600 px-4 py-3 text-sm font-semibold text-white transition-colors hover:bg-blue-500"
             >
-              <i data-lucide="copy" class="h-4 w-4"></i>
+              <i data-lucide="copy" class="h-4 w-4 shrink-0"></i>
               <span class="copy-label">Copy gnshawon.me@gmail.com</span>
             </button>
 
             <a
               href="mailto:gnshawon.me@gmail.com"
-              class="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-700 bg-slate-800 px-4 py-3 text-sm font-medium text-slate-100 transition-colors hover:border-slate-500 hover:bg-slate-700"
+              class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-slate-700 bg-slate-800 px-4 py-3 text-sm font-medium text-slate-100 transition-colors hover:border-slate-500 hover:bg-slate-700"
             >
-              <i data-lucide="mail" class="h-4 w-4 text-slate-300"></i>
+              <i data-lucide="mail" class="h-4 w-4 shrink-0 text-slate-300"></i>
               <span>Email Directly</span>
             </a>
 
             <a
               href="tel:+8801865317869"
-              class="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-700 bg-slate-800 px-4 py-3 text-sm font-medium text-slate-100 transition-colors hover:border-slate-500 hover:bg-slate-700"
+              class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-slate-700 bg-slate-800 px-4 py-3 text-sm font-medium text-slate-100 transition-colors hover:border-slate-500 hover:bg-slate-700"
             >
-              <i data-lucide="phone" class="h-4 w-4 text-slate-300"></i>
+              <i data-lucide="phone" class="h-4 w-4 shrink-0 text-slate-300"></i>
               <span>+88-01865317869</span>
             </a>
 
@@ -771,7 +772,7 @@
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Chat on WhatsApp"
-              class="inline-flex items-center justify-center gap-2 rounded-xl border border-emerald-500/40 bg-emerald-600/15 px-4 py-3 text-sm font-semibold text-emerald-300 transition-colors hover:border-emerald-400 hover:bg-emerald-600/25 hover:text-emerald-200"
+              class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-emerald-500/40 bg-emerald-600/15 px-4 py-3 text-sm font-semibold text-emerald-300 transition-colors hover:border-emerald-400 hover:bg-emerald-600/25 hover:text-emerald-200"
             >
               <svg class="h-4 w-4 shrink-0 fill-current" viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.473 1.331 4.985L2 22l5.188-1.361a9.927 9.927 0 0 0 4.843 1.258h.004c5.515 0 9.968-4.453 9.968-9.969A9.922 9.922 0 0 0 19.08 4.92 9.922 9.922 0 0 0 12.031 2zm5.814 14.273c-.244.688-1.418 1.316-1.976 1.399-.507.075-1.148.107-1.853-.117-.428-.136-.977-.318-1.681-.622-2.956-1.276-4.887-4.253-5.035-4.45-.147-.197-1.202-1.599-1.202-3.05 0-1.451.76-2.164 1.03-2.459.27-.295.589-.369.786-.369.196 0 .393.002.565.01.181.009.424-.069.663.506.245.59.834 2.034.907 2.182.074.147.123.319.025.516-.098.196-.147.319-.295.491-.147.172-.31.384-.442.516-.147.147-.301.307-.129.602.172.295.764 1.261 1.641 2.043 1.127 1.005 2.077 1.316 2.372 1.464.295.147.467.123.639-.074.172-.196.737-.86.933-1.155.197-.295.393-.246.663-.147.27.098 1.719.811 2.014.958.295.148.491.221.565.344.073.123.073.713-.171 1.401z"/>
@@ -783,9 +784,9 @@
               href="./Generalist_CV_Golam_Nobi_Shawon.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              class="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-700 bg-slate-800 px-4 py-3 text-sm font-medium text-slate-100 transition-colors hover:border-slate-500 hover:bg-slate-700"
+              class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-slate-700 bg-slate-800 px-4 py-3 text-sm font-medium text-slate-100 transition-colors hover:border-slate-500 hover:bg-slate-700"
             >
-              <i data-lucide="file-down" class="h-4 w-4 text-slate-300"></i>
+              <i data-lucide="file-down" class="h-4 w-4 shrink-0 text-slate-300"></i>
               <span>View / Download CV</span>
             </a>
           </div>
@@ -834,7 +835,7 @@
     target="_blank"
     rel="noopener noreferrer"
     aria-label="Chat on WhatsApp"
-    class="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-600 p-3.5 text-sm font-semibold text-white shadow-lg shadow-emerald-950/20 transition-all hover:-translate-y-0.5 hover:bg-emerald-700 hover:shadow-xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 sm:px-4 sm:py-2.5"
+    class="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-600 p-3.5 text-sm font-semibold text-white shadow-lg shadow-emerald-950/20 ring-2 ring-white/90 transition-all hover:-translate-y-0.5 hover:bg-emerald-700 hover:shadow-xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 sm:px-4 sm:py-2.5"
   >
     <svg class="h-4 w-4 shrink-0 fill-current" viewBox="0 0 24 24" aria-hidden="true">
       <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.473 1.331 4.985L2 22l5.188-1.361a9.927 9.927 0 0 0 4.843 1.258h.004c5.515 0 9.968-4.453 9.968-9.969A9.922 9.922 0 0 0 19.08 4.92 9.922 9.922 0 0 0 12.031 2zm5.814 14.273c-.244.688-1.418 1.316-1.976 1.399-.507.075-1.148.107-1.853-.117-.428-.136-.977-.318-1.681-.622-2.956-1.276-4.887-4.253-5.035-4.45-.147-.197-1.202-1.599-1.202-3.05 0-1.451.76-2.164 1.03-2.459.27-.295.589-.369.786-.369.196 0 .393.002.565.01.181.009.424-.069.663.506.245.59.834 2.034.907 2.182.074.147.123.319.025.516-.098.196-.147.319-.295.491-.147.172-.31.384-.442.516-.147.147-.301.307-.129.602.172.295.764 1.261 1.641 2.043 1.127 1.005 2.077 1.316 2.372 1.464.295.147.467.123.639-.074.172-.196.737-.86.933-1.155.197-.295.393-.246.663-.147.27.098 1.719.811 2.014.958.295.148.491.221.565.344.073.123.073.713-.171 1.401z"/>
